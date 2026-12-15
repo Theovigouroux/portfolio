@@ -3,164 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Theo Vigouroux — Portfolio GEII</title>
+<title>Un peu plus sur moi — Theo Vigouroux</title>
 <style>
-.btn-detail {
-  margin-top: 14px;
-  padding: 8px 18px;
-  font-size: 13px;
-  font-weight: 500;
-  border: 1px solid var(--border);
-  color: var(--gray);
-  background: var(--card);
-  border-radius: 980px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: all .2s ease;
-}
-.btn-detail:hover {
-  border-color: rgba(41,151,255,.4);
-  color: var(--white);
-  background: rgba(41,151,255,.08);
-}
-.btn-detail .chevron {
-  font-size: 10px;
-  transition: transform .3s ease;
-}
-.btn-detail.open .chevron {
-  transform: rotate(180deg);
-}
-.tl-detail-wrap {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows .4s cubic-bezier(.4,0,.2,1);
-}
-.tl-detail-wrap.open {
-  grid-template-rows: 1fr;
-}
-.tl-detail-inner {
-  overflow: hidden;
-}
-.tl-detail {
-  margin-top: 16px;
-  padding: 22px 26px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  opacity: 0;
-  transform: translateY(-8px);
-  transition: opacity .35s ease .1s, transform .35s ease .1s, border-color .3s;
-}
-.tl-detail-wrap.open .tl-detail {
-  opacity: 1;
-  transform: translateY(0);
-  border-color: rgba(41,151,255,.2);
-}
-.tl-detail h4 {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: var(--blue);
-  margin: 20px 0 8px;
-}
-.tl-detail h4:first-child { margin-top: 0; }
-.tl-detail p {
-  color: var(--gray);
-  font-size: 14px;
-  line-height: 1.65;
-  font-weight: 300;
-}
-.tl-detail .quote {
-  margin: 20px 0 0;
-}
-.avis-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
-}
-.avis-card {
-  background: rgba(255,255,255,0.03);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  transition: border-color .3s, transform .2s;
-}
-.avis-card:hover {
-  border-color: rgba(41,151,255,.3);
-  transform: translateY(-2px);
-}
-.avis-header {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.avis-avatar {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1px solid var(--border);
-  flex-shrink: 0;
-  background: var(--card);
-}
-.avis-avatar.initials {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--blue);
-  background: rgba(41,151,255,.12);
-}
-.avis-id { min-width: 0; }
-.avis-name {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--white);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.avis-role {
-  font-size: 12px;
-  color: var(--gray);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.avis-text {
-  font-size: 13.5px;
-  font-style: italic;
-  font-weight: 300;
-  line-height: 1.6;
-  color: rgba(255,255,255,0.75);
-}
-/* Barre de progression de traduction */
-.i18n-progress-bar {
-  position: fixed;
-  top: 52px;
-  left: 0;
-  width: 0%;
-  height: 3px;
-  background-color: var(--blue, #2997ff);
-  box-shadow: 0 0 10px rgba(41, 151, 255, 0.8);
-  z-index: 101;
-  opacity: 0;
-  transition: width 0.3s ease, opacity 0.3s ease;
-  pointer-events: none;
-}
-.i18n-progress-bar.active {
-  opacity: 1;
-}
-.nav-toggle{display:none;background:none;border:none;color:var(--white);font-size:26px;cursor:pointer;line-height:1;padding:2px 4px}
+  .nav-toggle{display:none;background:none;border:none;color:var(--white);font-size:26px;cursor:pointer;line-height:1;padding:2px 4px}
 @media(max-width:768px){
   .nav-toggle{display:block}
   nav ul{
@@ -175,543 +20,432 @@
   nav ul li a{display:block;padding:16px 24px;font-size:15px;color:var(--gray)}
   nav ul li:not(:last-child) a{border-bottom:1px solid var(--border)}
 }
-:root {
-  --bg: #000;
-  --white: #f5f5f7;
-  --gray: #86868b;
-  --blue: #2997ff;
-  --card: rgba(255,255,255,0.04);
-  --border: rgba(255,255,255,0.08);
-}
+:root{--bg:#000;--white:#f5f5f7;--gray:#86868b;--blue:#2997ff;--card:rgba(255,255,255,0.04);--border:rgba(255,255,255,0.08)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  background:var(--bg);color:var(--white);
-  font-family:-apple-system,'Helvetica Neue',sans-serif;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  background:rgba(0,0,0,0.72);
-  backdrop-filter:saturate(180%) blur(20px);
-  border-bottom:1px solid var(--border);
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 40px;height:52px;
-}
-.logo{font-size:17px;font-weight:500;color:var(--white)}
+body{background:var(--bg);color:var(--white);font-family:-apple-system,'Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(0,0,0,0.72);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:52px}
+.logo{font-size:17px;font-weight:500;color:var(--white);text-decoration:none}
 nav ul{display:flex;gap:28px;list-style:none}
 nav ul a{color:var(--gray);font-size:13px;text-decoration:none;transition:color .2s}
-nav ul a:hover{color:var(--white)}
-.hero{
-  min-height:100vh;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;text-align:center;
-  padding:100px 20px 60px;position:relative;overflow:hidden;
-}
-.hero-glow{
-  position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);
-  width:700px;height:500px;
-  background:radial-gradient(ellipse,rgba(41,151,255,.15) 0%,transparent 70%);
-  pointer-events:none;animation:pulseGlow 4s ease-in-out infinite;
-}
+nav ul a:hover,nav ul a.active{color:var(--white)}
+
+/* HERO */
+.hero{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 20px 60px;position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(41,151,255,.12) 0%,transparent 70%);pointer-events:none;animation:pulseGlow 4s ease-in-out infinite}
 @keyframes pulseGlow{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}}
-.hero-tag{
-  font-size:13px;letter-spacing:2px;text-transform:uppercase;
-  color:var(--blue);font-weight:500;margin-bottom:20px;
-  opacity:0;animation:fadeUp .8s .2s forwards;
-}
-.hero h1{
-  font-size:clamp(48px,8vw,92px);font-weight:700;
-  line-height:1.05;letter-spacing:-3px;
-  background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.55) 100%);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  background-clip:text;
-  opacity:0;animation:fadeUp .9s .4s forwards;
-}
-.hero-sub{
-  margin-top:24px;font-size:clamp(17px,2.5vw,23px);
-  color:var(--gray);font-weight:300;max-width:540px;
-  opacity:0;animation:fadeUp .9s .6s forwards;
-}
-.hero-cta{
-  margin-top:40px;display:flex;gap:16px;flex-wrap:wrap;justify-content:center;
-  opacity:0;animation:fadeUp .9s .8s forwards;
-}
-.btn{
-  padding:13px 26px;border-radius:980px;font-size:15px;font-weight:500;
-  cursor:pointer;text-decoration:none;transition:all .25s;display:inline-block;
-}
-.btn-p{background:var(--blue);color:#fff;border:none}
-.btn-p:hover{background:#47a9ff;transform:scale(1.03)}
-.btn-g{background:rgba(255,255,255,.08);color:var(--white);border:1px solid var(--border)}
-.btn-g:hover{background:rgba(255,255,255,.13);transform:scale(1.03)}
-.scroll-hint{
-  position:absolute;bottom:36px;display:flex;flex-direction:column;align-items:center;gap:8px;
-  color:var(--gray);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
-  animation:bounce 2s ease-in-out infinite;
-}
-.scroll-hint span{width:1px;height:36px;background:linear-gradient(to bottom,transparent,var(--gray))}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.hero-tag{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:500;margin-bottom:20px;opacity:0;animation:fadeUp .8s .2s forwards}
+.hero h1{font-size:clamp(44px,7vw,80px);font-weight:700;line-height:1.05;letter-spacing:-3px;background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.55) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;opacity:0;animation:fadeUp .9s .4s forwards}
+.hero-sub{margin-top:20px;font-size:clamp(15px,2vw,19px);color:var(--gray);font-weight:300;max-width:600px;line-height:1.7;opacity:0;animation:fadeUp .9s .6s forwards}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-.sec{padding:100px 40px;max-width:1100px;margin:0 auto}
-.lbl{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:12px}
-.ttl{font-size:clamp(32px,5vw,54px);font-weight:700;letter-spacing:-2px;line-height:1.08;margin-bottom:20px}
-.bdy{color:var(--gray);font-size:17px;line-height:1.65;max-width:620px;font-weight:300}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:52px}
-.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:52px}
-.card{
-  background:var(--card);border:1px solid var(--border);border-radius:20px;
-  padding:32px;position:relative;overflow:hidden;
-  opacity:0;transform:translateY(28px);
-  transition:opacity .6s,transform .6s,border-color .3s;
-}
-.card.on{opacity:1;transform:translateY(0)}
-.card:hover{border-color:rgba(41,151,255,.25)}
-.ci{font-size:30px;margin-bottom:14px}
-.card h3{font-size:19px;font-weight:700;letter-spacing:-.3px;margin-bottom:10px}
-.card p{color:var(--gray);font-size:14px;line-height:1.65;font-weight:300}
-.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
-.tag{padding:3px 10px;border-radius:6px;font-size:11px;font-weight:500;background:rgba(255,255,255,.06);color:rgba(255,255,255,.45);border:1px solid var(--border)}
-.bdg{display:inline-block;padding:3px 11px;border-radius:980px;font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;background:rgba(41,151,255,.15);color:var(--blue);margin-bottom:14px}
-.timeline{margin-top:52px;position:relative;padding-left:28px}
-.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,var(--blue) 10%,var(--blue) 90%,transparent)}
-.tl{padding-bottom:44px;position:relative;opacity:0;transform:translateX(-16px);transition:opacity .6s,transform .6s}
-.tl.on{opacity:1;transform:translateX(0)}
-.tl-dot{position:absolute;left:-34px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px rgba(41,151,255,.6)}
-.tl-date{font-size:11px;color:var(--blue);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
-.tl h3{font-size:19px;font-weight:700;margin-bottom:6px;letter-spacing:-.3px}
-.tl p{color:var(--gray);font-size:14px;line-height:1.6;font-weight:300}
-.sw{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:52px}
-.sk{opacity:0;transform:translateX(-10px);transition:opacity .5s,transform .5s}
-.sk.on{opacity:1;transform:translateX(0)}
-.sk-lbl{display:flex;justify-content:space-between;margin-bottom:7px}
-.sk-lbl span:first-child{font-size:14px;font-weight:500}
-.sk-lbl span:last-child{font-size:12px;color:var(--gray)}
-.sk-bar{height:3px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden}
-.sk-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--blue),#7cacff);width:0;transition:width 1.2s cubic-bezier(.4,0,.2,1)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
-.chip{padding:9px 18px;border-radius:980px;border:1px solid var(--border);font-size:14px;color:var(--white);background:var(--card);opacity:0;transform:scale(.9);transition:opacity .4s,transform .4s,border-color .3s}
-.chip.on{opacity:1;transform:scale(1)}
-.chip:hover{border-color:var(--blue)}
-.goal{
-  background:linear-gradient(135deg,rgba(41,151,255,.12),rgba(41,151,255,.03));
-  border:1px solid rgba(41,151,255,.2);border-radius:24px;
-  padding:60px 52px;text-align:center;position:relative;overflow:hidden;
-  margin-top:40px;opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s;
-}
-.goal.on{opacity:1;transform:translateY(0)}
-.goal::before{content:'';position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:400px;height:300px;background:radial-gradient(ellipse,rgba(41,151,255,.12),transparent 70%)}
-.goal h2{font-size:36px;font-weight:700;letter-spacing:-1.5px;margin-bottom:18px}
-.goal p{color:var(--gray);font-size:16px;line-height:1.7;max-width:560px;margin:0 auto 28px;font-weight:300}
-.quote{
-  border-left:2px solid var(--blue);padding:18px 26px;
-  background:rgba(41,151,255,.04);border-radius:0 12px 12px 0;
-  margin:40px 0;opacity:0;transform:translateX(-16px);transition:opacity .7s,transform .7s;
-}
-.quote.on{opacity:1;transform:translateX(0)}
-.quote blockquote{font-size:19px;font-style:italic;font-weight:300;line-height:1.55;margin-bottom:8px}
-.quote cite{font-size:12px;color:var(--blue);letter-spacing:1px;text-transform:uppercase}
-.pcrd{
-  background:var(--card);border:1px solid var(--border);border-radius:20px;
-  padding:32px;opacity:0;transform:translateY(28px);
-  transition:opacity .6s,transform .6s,border-color .3s;
-}
-.pcrd.on{opacity:1;transform:translateY(0)}
-.pcrd:hover{border-color:rgba(255,255,255,.15)}
-.tstat-row{display:flex;gap:40px;margin:28px 0 28px;flex-wrap:wrap}
-.tstat .num{font-size:46px;font-weight:700;letter-spacing:-2px;line-height:1;color:var(--white)}
-.tstat .tlbl{font-size:12px;color:var(--gray);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
-.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px}
-.dest{
-  background:var(--card);border:1px solid var(--border);border-radius:12px;
-  padding:12px 14px;display:flex;align-items:center;gap:10px;
-  opacity:0;transform:scale(.94);transition:opacity .4s,transform .4s,background .2s;cursor:default;
-}
-.dest.on{opacity:1;transform:scale(1)}
-.dest:hover{background:rgba(255,255,255,.07)}
-.de{font-size:20px;flex-shrink:0}
-.dn{font-size:13px;font-weight:500}
-.dc{font-size:11px;color:var(--blue)}
-.sprow{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.sp{
-  display:flex;align-items:center;gap:8px;
-  padding:9px 16px;border-radius:12px;
-  background:var(--card);border:1px solid var(--border);
-  font-size:14px;font-weight:500;
-  opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s,border-color .3s;
-}
-.sp.on{opacity:1;transform:translateY(0)}
-.sp:hover{border-color:rgba(41,151,255,.3)}
-.sp.init{border-style:dashed;color:var(--gray)}
-.se{font-size:17px}
-.projets-preview{display:flex;flex-direction:column;margin-top:24px}
-.teaser-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:32px}
-.teaser-item{
-  background:var(--card);border:1px solid var(--border);border-radius:16px;
-  padding:20px 22px;display:flex;align-items:center;gap:16px;
-  opacity:0;transform:translateY(20px);
-  transition:opacity .5s,transform .5s,border-color .3s;
-}
-.teaser-item.on{opacity:1;transform:translateY(0)}
-.teaser-item:hover{border-color:rgba(41,151,255,.25)}
-.teaser-icon{font-size:28px;flex-shrink:0}
-.teaser-title{font-size:15px;font-weight:600;margin-bottom:3px}
-.teaser-sub{font-size:12px;color:var(--gray);font-weight:300}.projets-cards-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:32px}
-.mini-card{
-  background:var(--card);border:1px solid var(--border);border-radius:16px;
-  padding:22px 24px;opacity:0;transform:translateY(20px);
-  transition:opacity .5s,transform .5s,border-color .3s;
-}
-.mini-card.on{opacity:1;transform:translateY(0)}
-.mini-card:hover{border-color:rgba(41,151,255,.25)}
-.mini-card h3{font-size:15px;font-weight:600;margin:10px 0 6px;letter-spacing:-.2px}
-.mini-card p{font-size:13px;color:var(--gray);font-weight:300}
-.contact{text-align:center;padding:80px 40px 120px}
-.contact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:780px}
-.contact-card{
-  display:flex;align-items:center;gap:16px;
-  background:var(--card);border:1px solid var(--border);border-radius:16px;
-  padding:22px 24px;text-decoration:none;color:var(--white);
-  transition:border-color .25s,background .25s,transform .2s;
-  position:relative;overflow:hidden;
-}
-.contact-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top left,rgba(41,151,255,.06),transparent 60%);opacity:0;transition:opacity .3s}
-.contact-card:hover::before{opacity:1}
-.contact-card:hover{border-color:rgba(41,151,255,.3);transform:translateY(-3px);box-shadow:0 12px 36px rgba(41,151,255,.08)}
-.contact-icon-wrap{
-  width:42px;height:42px;border-radius:12px;flex-shrink:0;
-  background:rgba(41,151,255,.1);border:1px solid rgba(41,151,255,.15);
-  display:flex;align-items:center;justify-content:center;color:var(--blue);
-}
-.contact-info{flex:1;min-width:0}
-.contact-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:4px}
-.contact-val{font-size:13px;font-weight:400;color:rgba(255,255,255,.75);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:768px){.contact-row{grid-template-columns:1fr}}
-.clinks{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-footer{border-top:1px solid var(--border);padding:24px 40px;text-align:center;color:rgba(134,134,139,.5);font-size:12px}
-.map-wrap{
-  background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:20px;
-  padding:20px;margin:32px 0 0;overflow:hidden;position:relative;
-}
-#worldmap{width:100%;height:auto;display:block;cursor:grab}
-#worldmap:active{cursor:grabbing}
-.map-country{fill:rgba(255,255,255,0.07);stroke:rgba(255,255,255,0.1);stroke-width:0.4;transition:fill .2s}
-.map-dot{fill:#ff3b30;filter:drop-shadow(0 0 5px rgba(255,59,48,0.9));cursor:pointer;transition:r .2s}
-.map-dot:hover{r:7}
+
+/* LAYOUT */
+.sec{padding:80px 40px;max-width:1100px;margin:0 auto}
+.lbl{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:12px;display:block}
+.ttl{font-size:clamp(30px,4vw,48px);font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-bottom:20px}
+.bdy{color:var(--gray);font-size:16px;line-height:1.75;font-weight:300}
+.sep{display:flex;align-items:center;gap:16px;margin:80px 0 52px}
+.sep-line{flex:1;height:1px;background:var(--border)}
+.sep-label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:600;white-space:nowrap}
+.fadein{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.fadein.on{opacity:1;transform:translateY(0)}
+
+/* STATS */
+.tstat-row{display:flex;gap:52px;margin:36px 0 40px;flex-wrap:wrap}
+.tstat .num{font-size:52px;font-weight:700;letter-spacing:-2px;line-height:1;color:var(--white)}
+.tstat .tlbl{font-size:12px;color:var(--gray);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+
+/* WORLD MAP */
+.map-wrap{background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:20px;padding:20px;margin:0 0 20px;overflow:hidden;position:relative}
+#worldmap{width:100%;height:auto;display:block}
+.map-country{fill:rgba(255,255,255,0.07);stroke:rgba(255,255,255,0.1);stroke-width:0.4}
+.map-dot{fill:#ff3b30;filter:drop-shadow(0 0 5px rgba(255,59,48,0.9));cursor:pointer}
 .map-pulse{fill:rgba(255,59,48,0.3);pointer-events:none}
-.map-tooltip{
-  position:absolute;background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);
-  color:#fff;padding:6px 12px;border-radius:8px;font-size:12px;font-weight:500;
-  border:1px solid rgba(255,59,48,0.3);pointer-events:none;
-  opacity:0;transition:opacity .15s;white-space:nowrap;z-index:10;
-}
-.map-legend{
-  display:flex;align-items:center;gap:8px;
-  font-size:12px;color:var(--gray);margin-top:10px;
-}
-.map-dot-ex{
-  display:inline-block;width:8px;height:8px;border-radius:50%;
-  background:#ff3b30;box-shadow:0 0 6px rgba(255,59,48,.8);flex-shrink:0;
-}
+.map-tooltip{position:absolute;background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);color:#fff;padding:6px 12px;border-radius:8px;font-size:12px;font-weight:500;border:1px solid rgba(255,59,48,0.3);pointer-events:none;opacity:0;transition:opacity .15s;white-space:nowrap;z-index:10}
+.map-legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--gray);margin-top:10px}
+.map-dot-ex{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b30;box-shadow:0 0 6px rgba(255,59,48,.8);flex-shrink:0}
+
+/* EXPLORER */
+.explorer{background:rgba(255,255,255,0.02);border:1px solid var(--border);border-radius:24px;overflow:hidden;margin-top:16px}
+.explorer-main{display:grid;grid-template-columns:1fr 1fr;min-height:400px}
+.explorer-img{position:relative;overflow:hidden;min-height:300px}
+.explorer-img img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s}
+.explorer-img img.fade{opacity:0}
+.explorer-img video{width:100%;height:100%;object-fit:cover;display:block}
+.explorer-img-overlay{position:absolute;inset:0;background:linear-gradient(to right,transparent 50%,rgba(0,0,0,.5))}
+.explorer-content{padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.explorer-counter{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:10px}
+.explorer-name{font-size:26px;font-weight:700;letter-spacing:-1px;margin-bottom:4px}
+.explorer-sub{font-size:13px;color:var(--blue);font-weight:500;margin-bottom:14px}
+.explorer-desc{color:var(--gray);font-size:14px;line-height:1.72;font-weight:300;flex:1}
+.explorer-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.explorer-tag{padding:3px 10px;border-radius:6px;font-size:11px;font-weight:500;background:rgba(255,255,255,.06);color:rgba(255,255,255,.45);border:1px solid var(--border)}
+.explorer-arrows{display:flex;gap:10px;margin-top:20px}
+.arrow-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--white);font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s}
+.arrow-btn:hover{background:rgba(41,151,255,.15);border-color:var(--blue)}
+.explorer-nav{display:flex;align-items:center;border-top:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
+.explorer-nav::-webkit-scrollbar{display:none}
+.explorer-nav-btn{flex-shrink:0;padding:13px 16px;font-size:12px;font-weight:500;color:var(--gray);cursor:pointer;border:none;background:none;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
+.explorer-nav-btn:hover{color:var(--white)}
+.explorer-nav-btn.active{color:var(--white);border-bottom-color:var(--blue)}
+
+/* MUSIC */
+.music-layout{display:grid;grid-template-columns:1fr 380px;gap:48px;align-items:start;margin-top:40px}
+.music-text .bdy{margin-bottom:28px}
+.music-genres{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.genre-row{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--card);border:1px solid var(--border);border-radius:14px;transition:border-color .25s}
+.genre-row:hover{border-color:rgba(255,255,255,.18)}
+.genre-dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex-shrink:0;box-shadow:0 0 8px rgba(41,151,255,.6)}
+.genre-name{font-size:14px;font-weight:600;min-width:120px}
+.genre-desc{font-size:12px;color:var(--gray);font-weight:300}
+.music-img-wrap{border-radius:20px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.music-img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.music-img-wrap video{width:100%;height:100%;object-fit:cover;display:block}
+.music-img-label{position:absolute;bottom:0;left:0;right:0;padding:20px;background:linear-gradient(to top,rgba(0,0,0,.8),transparent);font-size:13px;color:rgba(255,255,255,.7);font-weight:300}
+
+/* CURSOR */
 .cg{position:fixed;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(41,151,255,.055),transparent 70%);pointer-events:none;z-index:0;transform:translate(-50%,-50%)}
+
+footer{border-top:1px solid var(--border);padding:24px 40px;text-align:center;color:rgba(134,134,139,.5);font-size:12px}
 @media(max-width:768px){
-  nav{padding:0 20px}
-  nav ul{display:none}
-  .sec{padding:70px 20px}
-  .g2,.sw{grid-template-columns:1fr}
-  .goal{padding:36px 24px}
+  nav{padding:0 20px}nav ul{display:none}
+  .sec{padding:60px 20px}
+  .explorer-main{grid-template-columns:1fr}
+  .music-layout{grid-template-columns:1fr}
+  .music-img-wrap{aspect-ratio:16/9}
 }
 </style>
 </head>
-<script defer src="assistant.js"></script>
-<script defer src="i18n.js"></script>
 <body>
 
 <div class="cg" id="cg"></div>
 
 <nav>
-  <a class="logo" href="index.html" style="text-decoration:none;color:var(--white)">Theo Vigouroux</a>
+  <a class="logo" href="index.html">Theo Vigouroux</a>
   <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">☰</button>
   <ul>
-    <li><a href="#about" data-i18n>Qui suis-je ?</a></li>
+    <li><a href="index.html#about" data-i18n>Qui suis-je ?</a></li>
     <li><a href="projets.html" data-i18n>Projets</a></li>
-    <li><a href="moi.html" data-i18n>Un peu plus sur moi</a></li>
+    <li><a href="moi.html" class="active" data-i18n>Un peu plus sur moi</a></li>
     <li><a href="assistant.html" data-i18n>Assistant IA</a></li>
-    <li><a href="#projet-pro">Projet professionnel</a></li>
-    <li><a href="#contact" data-i18n>Contact</a></li>
+    <li><a href="index.html#contact" data-i18n>Contact</a></li>
   </ul>
 </nav>
-<div id="i18nProgressBar" class="i18n-progress-bar"></div>
+
+<!-- Barre de chargement bleue sous la nav bar -->
+<div id="i18nProgressBar"></div>
+
+<!-- HERO -->
 <div class="hero">
   <div class="hero-glow"></div>
-  <p class="hero-tag" data-i18n>Theo Vigouroux &middot; Etudiant GEII &middot; Futur Ingenieur</p>
-  <h1 data-i18n>Electricite.<br>Code. Innovation.</h1>
-  <p class="hero-sub" data-i18n>BUT Genie Electrique et Informatique Industrielle &mdash; passionne par les systemes embarques et l'aeronautique.</p>
-  <div class="hero-cta">
-    <a href="#projets" class="btn btn-p" data-i18n>Voir mes projets</a>
-  </div>
-  <div class="scroll-hint"><span></span>Scroll</div>
+  <p class="hero-tag" data-i18n>Theo Vigouroux &middot; Au-dela du technique</p>
+  <h1 data-i18n>Un peu plus<br>sur moi.</h1>
+  <p class="hero-sub" data-i18n>Ingenieur en devenir, mais avant tout quelqu'un de curieux et passionne. Voyages, sport, musique et sciences — voila ce qui me construit autant que mes etudes.</p>
 </div>
 
-<section class="sec" id="problematique" style="padding-top:48px;padding-bottom:24px">
-  <div class="card" style="text-align:center;border:2px solid var(--blue);box-shadow:0 0 36px rgba(41,151,255,.3);padding:36px 24px">
-    <p class="lbl">Problématique</p>
-    <h2 class="ttl" style="font-size:clamp(22px,4.5vw,36px);margin:0 auto;max-width:760px">Comment ma formation en GEII et mes qualités humaines peuvent-elles me préparer à devenir cadre ingénieur dans l’aéronautique ?</h2>
-  </div>
-</section>
+<section class="sec">
 
-<section class="sec" id="about">
-  <p class="lbl" data-i18n>Qui suis-je ?</p>
-  <h2 class="ttl" data-i18n>Technique, leadership,<br>et ambition.</h2>
-  <p class="bdy" data-i18n>Je combine une solide rigueur technique avec une capacite naturelle a federer des equipes. Ma voie : l'excellence operationnelle dans le secteur aeronautique.</p>
-  <div class="g2">
-    <div class="card"><div class="ci">&#9889;</div><h3 data-i18n>Electronique &amp; Embarque</h3><p data-i18n>De la conception de circuits NE555 a la programmation Arduino, je maitrise la chaine complete de l'electronique industrielle.</p></div>
-    <div class="card"><div class="ci">&#128187;</div><h3 data-i18n>Developpement Software</h3><p data-i18n>Programmation en C, MicroPython et Arduino. Creation de logiciels, jeux et systemes de controle embarques.</p></div>
-    <div class="card"><div class="ci">&#128295;</div><h3 data-i18n>Conception CAO</h3><p data-i18n>Modelisation 3D avec SolidWorks — coques de protection, supports cameras, fabrication orientee contraintes reelles.</p></div>
-    <div class="card"><div class="ci">&#9992;</div><h3 data-i18n>Vision Aeronautique</h3><p data-i18n>Mon ambition : rejoindre Air France en tant qu'ingenieur cadre, au coeur de la maintenance et de l'innovation de demain.</p></div>
-  </div>
-</section>
-
-<section class="sec" id="parcours">
-  <p class="lbl" data-i18n>Formation &amp; Experience</p>
-  <h2 class="ttl" data-i18n>Un parcours construit<br>avec methode.</h2>
-  <div class="timeline">
-  <div class="tl">
-  <div class="tl-dot"></div>
-  <p class="tl-date">Ete 2026</p>
-  <h3 data-i18n>ATE &mdash; Caisse d'Epargne, Corbeil-Essonnes</h3>
-  <p data-i18n>Poste principalement en accueil agence &mdash; reponse aux demandes clients et accompagnement personnalise.</p>
-</div>
-    <div class="tl"><div class="tl-dot"></div><p class="tl-date">2025 &mdash; Present</p><h3 data-i18n>BUT GEII &mdash; Genie Electrique &amp; Informatique Industrielle</h3><p data-i18n>Formation en cours &mdash; robotique mobile, developpement C, instrumentation electronique, systemes automatises.</p></div>
-    <div class="tl"><div class="tl-dot"></div><p class="tl-date">2023 &mdash; 2025</p><h3 data-i18n>Baccalaureat STI2D &mdash; Specialite SIN</h3><p data-i18n>Systemes d'Information et Numerique. Skateboard electrique Raspberry Pi, amplificateur sonore eco-concu, modelisation SolidWorks.</p></div>
-    <div class="tl"><div class="tl-dot"></div><p class="tl-date" data-i18n>Experience</p><h3 data-i18n>Stage d'observation &mdash; Empruntis, Montgeron</h3><p data-i18n>Immersion en courtage financier &mdash; analyse relation client, enjeux organisationnels, comprehension des structures de conseil.</p></div>
-  </div>
-</section>
-
-<section class="sec" id="projets">
-  <p class="lbl" data-i18n>Realisations</p>
-  <h2 class="ttl" data-i18n>Projets phares.</h2>
-  <div class="projets-preview">
-    <p class="bdy" style="max-width:100%" data-i18n>De la theorie a l'objet physique — 6 projets realises entre le BUT GEII et le Bac STI2D. Robot suiveur de ligne en Arduino, jeu Invaders en C, skateboard electrique sous Raspberry Pi Pico, metronome NE555, amplificateur eco-concu et modelisation 3D SolidWorks. Chaque projet est une demonstration concrete d'une competence technique maitrisee.</p>
-    <a href="projets.html" class="btn btn-p" style="margin-top:28px;align-self:flex-start" data-i18n>Voir tous les projets &rarr;</a>
+  <!-- ══ VOYAGES ══ -->
+  <div class="fadein">
+    <span class="lbl" data-i18n>Passion #1</span>
+    <h2 class="ttl" data-i18n>L'appel du large.</h2>
+    <p class="bdy" style="max-width:700px" data-i18n>Le voyage est pour moi bien plus qu'un loisir — c'est une veritable ecole de vie. Depuis mon plus jeune age, j'ai eu la chance de decouvrir des cultures radicalement differentes, des paysages qui coupent le souffle et des rencontres qui marquent. 24 voyages dans 20 destinations sur 4 continents m'ont appris a m'adapter, a gerer l'imprévu, a observer le monde autrement. C'est aussi cette passion qui nourrit profondement mon envie de travailler dans le secteur aeronautique : l'avion n'est pas qu'un moyen de transport, c'est une porte ouverte sur le monde.</p>
   </div>
 
-  <div class="projets-cards-row">
-    <div class="mini-card"><span class="bdg">GEII</span><h3 data-i18n>🤖 Robot suiveur de ligne</h3><p data-i18n>Arduino + capteurs IR</p></div>
-    <div class="mini-card"><span class="bdg">GEII</span><h3 data-i18n>🎮 Jeu Invaders</h3><p data-i18n>Langage C pur</p></div>
-    <div class="mini-card"><span class="bdg">STI2D</span><h3 data-i18n>🛹 Skateboard electrique</h3><p data-i18n>Raspberry Pi Pico</p></div>
-    <div class="mini-card"><span class="bdg">STI2D</span><h3 data-i18n>🔊 Ampli eco-concu</h3><p data-i18n>Chassis carton recycle</p></div>
+  <!-- STATS -->
+  <div class="tstat-row fadein">
+    <div class="tstat"><div class="num">24</div><div class="tlbl" data-i18n>Voyages</div></div>
+    <div class="tstat"><div class="num">2O</div><div class="tlbl" data-i18n>Destinations</div></div>
+    <div class="tstat"><div class="num">4</div><div class="tlbl" data-i18n>Continents</div></div>
   </div>
-</section>
 
-<section class="sec" id="projet-pro">
-  <p class="lbl">Projet professionnel</p>
-  <h2 class="ttl">Cap sur Air France.</h2>
-  <div class="card" style="border:2px solid var(--blue);box-shadow:0 0 28px rgba(41,151,255,.25)"><div class="ci">&#9992;</div><h3>Mon objectif : cadre ingénieur chez Air France</h3><p>J’aimerais devenir cadre ingénieur chez Air France pour réunir ma passion pour l’aéronautique, les systèmes embarqués et le travail en équipe. Mon parcours envisagé : valider mon BUT GEII, intégrer une école d’ingénieurs, puis me spécialiser dans la maintenance aéronautique.</p></div>
-  <div class="card" style="margin-top:16px"><img src="data:image/jpeg;base64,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" alt="Illustration du Protagoniste (ENFJ)" style="width:160px;height:160px;object-fit:cover;border-radius:16px;display:block;margin:0 0 16px;background:#fff"><div class="ci">&#127775;</div><h3>Mon profil : Protagoniste (ENFJ)</h3>
-<p>D’après le test de <a href="https://www.16personalities.com/enfj-personality" target="_blank" rel="noopener">16Personalities</a>, je suis un « Protagoniste » : quelqu’un qui aime aider les autres, agit selon ses valeurs et sait guider un groupe vers un objectif commun. <small>(Image : 16Personalities)</small></p>
-<p style="margin-top:12px"><strong>Pourquoi cela peut m’aider à devenir cadre :</strong></p>
-<p style="margin-top:8px">&bull; <strong>Comprendre les gens :</strong> je repère vite ce que ressentent mes camarades, ce qui aide à écouter une équipe et à désamorcer les tensions.</p>
-<p>&bull; <strong>Fédérer :</strong> je cherche un terrain d’entente, utile pour faire avancer un groupe dans la même direction.</p>
-<p>&bull; <strong>Montrer l’exemple :</strong> je préfère convaincre par mon sérieux et mon implication que par l’autorité.</p>
-<p>&bull; <strong>Rester positif :</strong> face aux difficultés d’un projet, j’essaie de garder l’équipe motivée.</p>
-<p>&bull; <strong>Communiquer au bon moment :</strong> je prends la parole quand la situation l’exige, par exemple pour présenter un projet ou arbitrer, et je sais rester discret le reste du temps.</p>
-<p style="margin-top:12px"><strong>Mes points de vigilance :</strong> vouloir trop aider peut me faire pousser les autres plus vite qu’ils ne le souhaitent, et je dois apprendre à prendre du recul. Un cadre doit aussi savoir déléguer et décider avec des critères techniques.</p></div>
-  <p class="bdy" style="margin-top:32px">Interviews fictives, rédigées à titre d’exemple.</p>
-  <div class="g2"><div class="card"><div style="display:flex;align-items:center;gap:12px;margin-bottom:16px"><span aria-hidden="true" style="width:56px;height:56px;border-radius:50%;background:var(--blue);color:#000;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:600">&#9992;&#65039;</span><strong>Camille (personnage fictif)</strong></div><h3>Interview 1 : ingénieur en maintenance aéronautique</h3><p style="margin-bottom:18px"><em>Scénario fictif : échange de 30 minutes en visio.</em></p><p style="margin:0 0 14px"><strong>À quoi ressemble une journée type ?</strong><br>« Je commence par les événements techniques de la nuit. Ensuite, j’analyse les pannes qui reviennent et je prépare des solutions avec l’atelier. Il y a aussi beaucoup de documentation. »</p><p style="margin:0 0 14px"><strong>Qu’est-ce qui vous a surpris dans ce métier ?</strong><br>« Le temps passé à justifier une décision. Une bonne idée ne suffit pas, il faut la démontrer et la tracer. »</p><p style="margin:0 0 14px"><strong>Que conseillez-vous à un étudiant en GEII ?</strong><br>« Garde ton goût pour le diagnostic, travaille ton anglais et cherche tôt un stage dans l’aéronautique. »</p>
-<h3 style="margin-top:22px">Bilan</h3><p style="margin-bottom:10px"><strong>Ce que j’en retiens :</strong> le métier mêle analyse, terrain et réglementation. Mon goût pour l’électronique est un atout, mais la traçabilité compte autant que la solution.</p><p style="margin-bottom:10px"><strong>Ce qu’il me manque :</strong> la connaissance de la réglementation aéronautique et un anglais technique solide.</p><p><strong>Mes prochaines actions :</strong> lire de la documentation technique en anglais, découvrir les règles de l’EASA et chercher un stage en maintenance.</p></div><div class="card"><div style="display:flex;align-items:center;gap:12px;margin-bottom:16px"><span aria-hidden="true" style="width:56px;height:56px;border-radius:50%;background:var(--blue);color:#000;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:600">&#9992;&#65039;</span><strong>Alex (personnage fictif)</strong></div><h3>Interview 2 : cadre responsable d’une équipe technique</h3><p style="margin-bottom:18px"><em>Scénario fictif : échange de 30 minutes par téléphone.</em></p><p style="margin:0 0 14px"><strong>Quelle part de technique reste dans votre poste ?</strong><br>« Moins qu’au début. Je dois comprendre les problèmes, mais surtout aider l’équipe à décider et à s’organiser. »</p><p style="margin:0 0 14px"><strong>Quelle situation est la plus délicate ?</strong><br>« Quand un avion est attendu et qu’un doute persiste. On explique le retard, on ne force jamais sur la sécurité. »</p><p style="margin:0 0 14px"><strong>Comment devient-on cadre ?</strong><br>« Avec un diplôme d’ingénieur ou une évolution interne. Dans les deux cas, il faut montrer qu’on sait prendre ses responsabilités. »</p>
-<h3 style="margin-top:22px">Bilan</h3><p style="margin-bottom:10px"><strong>Ce que j’en retiens :</strong> être cadre, c’est assumer des décisions et fédérer. La sécurité passe avant les délais.</p><p style="margin-bottom:10px"><strong>Ce qu’il me manque :</strong> une expérience concrète du management et de la gestion des priorités sous pression.</p><p><strong>Mes prochaines actions :</strong> piloter un projet de groupe en BUT, travailler ma prise de parole et me renseigner sur les écoles d’ingénieurs en alternance.</p></div></div>
-</section>
-
-<section class="sec" id="comp">
-  <p class="lbl" data-i18n>Competences</p>
-  <h2 class="ttl" data-i18n>Hard skills &amp; Soft skills.</h2>
-  <div class="sw">
-    <div class="sk"><div class="sk-lbl"><span data-i18n>Programmation C</span><span>85%</span></div><div class="sk-bar"><div class="sk-fill" data-w="85"></div></div></div>
-    <div class="sk"><div class="sk-lbl"><span data-i18n>MicroPython / Arduino</span><span>80%</span></div><div class="sk-bar"><div class="sk-fill" data-w="80"></div></div></div>
-    <div class="sk"><div class="sk-lbl"><span data-i18n>Electronique analogique</span><span>75%</span></div><div class="sk-bar"><div class="sk-fill" data-w="75"></div></div></div>
-    <div class="sk"><div class="sk-lbl"><span data-i18n>SolidWorks (CAO)</span><span>70%</span></div><div class="sk-bar"><div class="sk-fill" data-w="70"></div></div></div>
-    <div class="sk"><div class="sk-lbl"><span data-i18n>Systemes embarques</span><span>78%</span></div><div class="sk-bar"><div class="sk-fill" data-w="78"></div></div></div>
-    <div class="sk"><div class="sk-lbl"><span data-i18n>Electronique numerique</span><span>72%</span></div><div class="sk-bar"><div class="sk-fill" data-w="72"></div></div></div>
-  </div>
-  <div class="chips">
-    <div class="chip" data-i18n>🎯 Leadership</div>
-    <div class="chip" data-i18n>🤝 Federateur d'equipe</div>
-    <div class="chip" data-i18n>💡 Innovation &amp; Brainstorming</div>
-    <div class="chip" data-i18n>📋 Gestion de projet</div>
-    <div class="chip" data-i18n>👈 Capacite d'ecoute</div>
-    <div class="chip" data-i18n>🔄 Polyvalence technique</div>
-    <div class="chip" data-i18n>⚙️ Rigueur</div>
-    <div class="chip" data-i18n>🚀 Curiosite &amp; Ambition</div>
-  </div>
-</section>
-
-<section class="sec" id="passions">
-  <p class="lbl" data-i18n>Au-dela du technique</p>
-  <h2 class="ttl" data-i18n>Un peu plus<br>sur moi.</h2>
-  <p class="bdy" data-i18n>Ingenieur en devenir, mais avant tout curieux du monde — 24 voyages sur 4 continents, 9 sports pratiques, une passion pour les cultures musicales avant-gardistes et les sciences vulgarisees. Tout ce qui fait qui je suis au-dela des competences techniques.</p>
-
-  <div class="teaser-grid">
-    <div class="teaser-item">
-      <span class="teaser-icon">✈️</span>
-      <div>
-        <div class="teaser-title" data-i18n>24 voyages</div>
-        <div class="teaser-sub" data-i18n>20 destinations &middot; 4 continents</div>
-      </div>
-    </div>
-    <div class="teaser-item">
-      <span class="teaser-icon">🏆</span>
-      <div>
-        <div class="teaser-title" data-i18n>9 sports</div>
-        <div class="teaser-sub" data-i18n>Escalade, Surf, Ski, Gym urbaine...</div>
-      </div>
-    </div>
-    <div class="teaser-item">
-      <span class="teaser-icon">🎵</span>
-      <div>
-        <div class="teaser-title" data-i18n>Cultures musicales</div>
-        <div class="teaser-sub" data-i18n>Digicore, New Jazz, Jersey Club...</div>
-      </div>
-    </div>
-    <div class="teaser-item">
-      <span class="teaser-icon">🔬</span>
-      <div>
-        <div class="teaser-title" data-i18n>Sciences &amp; curiosite</div>
-        <div class="teaser-sub" data-i18n>Innovation, tech, vulgarisation</div>
-      </div>
+  <!-- MAP -->
+  <div class="fadein">
+    <div class="map-wrap">
+      <div id="map-tooltip" class="map-tooltip"></div>
+      <svg id="worldmap" viewBox="0 0 960 500" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="map-legend"><span class="map-dot-ex"></span> <span data-i18n>Mes destinations &mdash; survole un point pour le nom</span></div>
     </div>
   </div>
 
-  <a href="moi.html" class="btn btn-p" style="margin-top:36px;display:inline-block" data-i18n>Decouvrir mon univers &rarr;</a>
-</section>
-
-
-<section class="sec" id="contact" style="padding-bottom:120px">
-  <p class="lbl" data-i18n>Contact</p>
-  <h2 class="ttl" data-i18n>Travaillons<br>ensemble.</h2>
-  <p class="bdy" data-i18n>Disponible pour des stages, alternances ou collaborations techniques. Je reponds generalement sous 24h.</p>
-
-  <div class="contact-row">
-    <a href="mailto:theovigouroux@outlook.com" class="contact-card">
-      <div class="contact-icon-wrap">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+  <!-- TRAVEL EXPLORER -->
+  <div class="fadein">
+    <p style="font-size:13px;color:var(--gray);margin-bottom:8px" data-i18n>Clique sur une destination pour decouvrir</p>
+    <div class="explorer" id="travel-explorer">
+      <div class="explorer-main">
+        <div class="explorer-img">
+          <img id="travel-img" src="bahamas-theo.jpeg" alt="Bahamas">
+          <video id="travel-video" autoplay loop muted playsinline style="display:none"></video>
+          <div class="explorer-img-overlay"></div>
+        </div>
+        <div class="explorer-content">
+          <div class="explorer-counter" id="travel-counter">01 / 19</div>
+          <div class="explorer-name" id="travel-name" data-i18n>Bahamas</div>
+          <div class="explorer-sub" id="travel-emoji" data-i18n>🏝️ Caraibes</div>
+          <div class="explorer-desc" id="travel-desc" data-i18n>Eau turquoise, sable blanc immacule, silence. Les Bahamas c'est l'image parfaite du paradis tropical. Un voyage qui marque les esprits et rappelle que la nature peut etre d'une beaute absolue. A remplacer par ta propre description !</div>
+          <div class="explorer-tags" id="travel-tags">
+            <span class="explorer-tag" data-i18n>Caraibes</span>
+            <span class="explorer-tag" data-i18n>Ocean</span>
+            <span class="explorer-tag" data-i18n>Detente</span>
+          </div>
+          <div class="explorer-arrows">
+            <button class="arrow-btn" onclick="travelNav(-1)">&#8592;</button>
+            <button class="arrow-btn" onclick="travelNav(1)">&#8594;</button>
+          </div>
+        </div>
       </div>
-      <div class="contact-info">
-        <div class="contact-title" data-i18n>Email</div>
-        <div class="contact-val">theovigouroux@outlook.com</div>
-      </div>
-    </a>
-    <a href="tel:0624649670" class="contact-card">
-      <div class="contact-icon-wrap">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.89 12 19.79 19.79 0 0 1 1.79 3.37 2 2 0 0 1 3.77 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      </div>
-      <div class="contact-info">
-        <div class="contact-title" data-i18n>Telephone</div>
-        <div class="contact-val">06 24 64 96 70</div>
-      </div>
-    </a>
-    <a href="https://github.com/Theovigouroux" target="_blank" class="contact-card">
-      <div class="contact-icon-wrap">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-      </div>
-      <div class="contact-info">
-        <div class="contact-title">GitHub</div>
-        <div class="contact-val">theovigouroux</div>
-      </div>
-    </a>
-    <a href="https://www.linkedin.com/in/théovigouroux" target="_blank" rel="noopener" class="contact-card">
-      <div class="contact-icon-wrap">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 12h18"/></svg>
-      </div>
-      <div class="contact-info">
-        <div class="contact-title" data-i18n>Linkedin</div>
-        <div class="contact-val">Linkedin</div>
-      </div>
-    </a>
+      <div class="explorer-nav" id="travel-nav"></div>
+    </div>
   </div>
+
+  <!-- ══ SPORT ══ -->
+  <div class="sep"><div class="sep-line"></div><span class="sep-label" data-i18n>Sport</span><div class="sep-line"></div></div>
+
+  <div class="fadein">
+    <span class="lbl" data-i18n>Passion #2</span>
+    <h2 class="ttl" data-i18n>Le depassement<br>par le sport.</h2>
+    <p class="bdy" style="max-width:700px" data-i18n>Le sport a toujours ete pour moi un moyen de me depasser et de tester mes limites. Pas dans un seul registre, mais dans des disciplines tres differentes — ce qui m'interesse c'est la diversite des defis : la precision, l'adrénaline, l'endurance, l'equilibre. Chaque sport m'a appris quelque chose sur moi-meme, sur ma capacite a perseverer, a gerer le stress, a progresser. 9 sports pratiques, autant d'ecoles differentes. A remplacer par ta propre description !</p>
+  </div>
+
+  <!-- SPORT EXPLORER -->
+  <div class="fadein">
+    <p style="font-size:13px;color:var(--gray);margin-bottom:8px" data-i18n>Clique sur un sport pour en savoir plus</p>
+    <div class="explorer" id="sport-explorer">
+      <div class="explorer-main">
+        <div class="explorer-img">
+          <img id="sport-img" src="" alt="Football">
+          <div class="explorer-img-overlay"></div>
+        </div>
+        <div class="explorer-content">
+          <div class="explorer-counter" id="sport-counter">01 / 09</div>
+          <div class="explorer-name" id="sport-name" data-i18n>Football</div>
+          <div class="explorer-sub" id="sport-emoji" data-i18n>⚽ Sport collectif</div>
+          <div class="explorer-desc" id="sport-desc" data-i18n>Le football c'est le sport de mon enfance, celui qui m'a appris l'esprit d'equipe, la communication et la gestion de la pression. Jouer collectif, lire le jeu, anticiper — des reflexes qui se retrouvent dans tous les aspects de ma vie. A remplacer par ta propre description !</div>
+          <div class="explorer-tags" id="sport-tags">
+            <span class="explorer-tag" data-i18n>Collectif</span>
+            <span class="explorer-tag" data-i18n>Tactique</span>
+            <span class="explorer-tag" data-i18n>Endurance</span>
+          </div>
+          <div class="explorer-arrows">
+            <button class="arrow-btn" onclick="sportNav(-1)">&#8592;</button>
+            <button class="arrow-btn" onclick="sportNav(1)">&#8594;</button>
+          </div>
+        </div>
+      </div>
+      <div class="explorer-nav" id="sport-nav"></div>
+    </div>
+  </div>
+
+  <!-- ══ MUSIQUE ══ -->
+  <div class="sep"><div class="sep-line"></div><span class="sep-label" data-i18n>Musique</span><div class="sep-line"></div></div>
+
+  <div class="music-layout fadein">
+    <div class="music-text">
+      <span class="lbl" data-i18n>Passion #3</span>
+      <h2 class="ttl" data-i18n>Un univers<br>musical singulier.</h2>
+      <p class="bdy" data-i18n>La musique occupe une place importante dans mon quotidien, pas en tant que musicien, mais en tant qu'auditeur curieux et attentif. Ce qui m'attire ce sont les genres qui bougent les lignes — les sons qu'on n'entend pas a la radio, ceux qui viennent de scenes underground, de villes comme Jersey City, Paris, Accra ou Tokyo. J'aime comprendre comment un genre emerge, comment il evolue, quelles influences il absorbe. C'est finalement la meme curiosite qui me pousse dans mes etudes techniques : comprendre les systemes de l'interieur.</p>
+      <div class="music-genres">
+        <div class="genre-row fadein">
+          <div class="genre-dot"></div>
+          <div class="genre-name" data-i18n>Digicore</div>
+          <div class="genre-desc" data-i18n>Hyperpop digitale, textures saturees, emotionalite brute et production experimentale</div>
+        </div>
+        <div class="genre-row fadein">
+          <div class="genre-dot"></div>
+          <div class="genre-name" data-i18n>New Jazz</div>
+          <div class="genre-desc" data-i18n>Jazz contemporain fusionne avec le neo-soul et l'electronique — Kamasi Washington, Yussef Dayes</div>
+        </div>
+        <div class="genre-row fadein">
+          <div class="genre-dot"></div>
+          <div class="genre-name" data-i18n>Jersey Club</div>
+          <div class="genre-desc" data-i18n>Percussions syncopees ultra-rapides, energie club du New Jersey — 160 BPM et samples vocaux</div>
+        </div>
+        <div class="genre-row fadein">
+          <div class="genre-dot"></div>
+          <div class="genre-name" data-i18n>kuthu</div>
+          <div class="genre-desc" data-i18n>Courant afro-urbain francophone, riddims jamaicains fusionnes avec la culture urbaine parisienne</div>
+        </div>
+        <div class="genre-row fadein">
+          <div class="genre-dot"></div>
+          <div class="genre-name" data-i18n>Bounce Music</div>
+          <div class="genre-desc" data-i18n>Genre hybride de la Nouvelle-Orleans, rythmique unique, culture locale profondement ancree</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="music-img-wrap fadein">
+        <img src="concert.jpg">
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SCIENCES ══ -->
+  <div class="sep"><div class="sep-line"></div><span class="sep-label" data-i18n>Sciences</span><div class="sep-line"></div></div>
+
+  <div class="fadein">
+    <span class="lbl" data-i18n>Passion #4</span>
+    <h2 class="ttl" data-i18n>La curiosite<br>comme moteur.</h2>
+    <p class="bdy" style="max-width:700px" data-i18n>Au-dela de mes etudes en GEII, je nourris une grande curiosite pour les sciences vulgarisees. Comprendre le "pourquoi" des choses — pourquoi un avion vole, comment fonctionne un reseau neuronal, pourquoi Internet est structure comme ca — est une quete permanente. Je suis regulierement des chaines de vulgarisation scientifique, je lis des articles de fond, et j'essaie de faire le lien entre ce que j'apprends en cours et ce qui se passe dans le monde reel. C'est cette meme curiosite qui fait de moi un etudiant investit et un futur ingenieur attentif aux innovations qui changent le monde.</p>
+  </div>
+
 </section>
 
 <footer>
-  <p data-i18n>&copy; 2025 &mdash; Portfolio GEII &middot; Concu avec passion pour l'ingenierie</p>
+  <p data-i18n>&copy; 2025 &mdash; Theo Vigouroux &middot; Portfolio GEII</p>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 <script>
-// Cursor glow
+// Cursor
 var cg = document.getElementById('cg');
-document.addEventListener('mousemove', function(e) {
-  cg.style.left = e.clientX + 'px';
-  cg.style.top = e.clientY + 'px';
-});
+document.addEventListener('mousemove', function(e){cg.style.left=e.clientX+'px';cg.style.top=e.clientY+'px'});
 
 // Observer
-var obs = new IntersectionObserver(function(entries) {
-  entries.forEach(function(entry) {
-    if (!entry.isIntersecting) return;
-    var el = entry.target;
-    var delay = parseInt(el.getAttribute('data-d') || 0);
-    setTimeout(function() {
-      el.classList.add('on');
-      if (el.classList.contains('sk')) {
-        var fill = el.querySelector('.sk-fill');
-        if (fill) fill.style.width = fill.getAttribute('data-w') + '%';
-      }
-    }, delay);
+var obs = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(!e.isIntersecting) return;
+    var el=e.target, d=parseInt(el.getAttribute('data-d')||0);
+    setTimeout(function(){el.classList.add('on')},d);
     obs.unobserve(el);
   });
-}, { threshold: 0.1 });
+},{threshold:0.1});
+document.querySelectorAll('.fadein').forEach(function(el,i){
+  el.setAttribute('data-d',i*60);
+  obs.observe(el);
+});
 
-function observe(sel, step) {
-  var els = document.querySelectorAll(sel);
-  els.forEach(function(el, i) {
-    el.setAttribute('data-d', i * step);
-    obs.observe(el);
+// ══ DATA ══
+var travels = [
+  {name:"Bahamas",emoji:"🏝️",region:"Caraibes",img:"bahamas-theo.jpeg",desc:"Eau turquoise, sable blanc immacule, silence. Les Bahamas c'est l'image parfaite du paradis tropical.",tags:["Caraibes","Ocean","Detente"]},
+  {name:"Bali",emoji:"🌴",region:"Asie du Sud-Est",img:"bali-theo.jpg",desc:"Entre temples ancestraux, rizières en terrasses et ocean indien — Bali est une ile qui ne ressemble a aucune autre.",tags:["Culture","Nature","Spirituel"]},
+  {name:"Maroc",emoji:"🕌",region:"Afrique du Nord",img:"maroc.jpg",desc:"Les souks de Marrakech, le desert du Sahara, les montagnes de l'Atlas. Le Maroc est une explosion de couleurs et de saveurs.",tags:["Culture","Gastronomie","Paysage"]},
+  {name:"Cap-Vert",emoji:"🌊",region:"Atlantique",img:"cap-vert.jpg",desc:"Un archipel suspendu au milieu de l'Atlantique, entre influences africaines et portugaises. Une destination hors des sentiers battus.",tags:["Ile","Musique","Ocean"]},
+  {name:"Martinique",emoji:"🏖️",region:"Caraibes",img:"",desc:"L'ile aux fleurs — entre foret tropicale, plages de sable noir et rhum agricole. La Martinique est un bout de France en plein ocean Atlantique.",tags:["Antilles","Nature","Gastronomie"]},
+  {name:"Guadeloupe",emoji:"🥥",region:"Caraibes",img:"",desc:"En forme de papillon, la Guadeloupe c'est deux iles aux caracteres bien distincts. Visites plusieurs fois, chaque sejour a revele de nouveaux coins de paradis.",tags:["Antilles","x2","Ocean"]},
+  {name:"Portugal",emoji:"🇵🇹",region:"Europe du Sud",img:"",desc:"Lisbonne et ses tramways, Porto et ses azulejos, l'Algarve et ses falaises dorées. Le Portugal est un pays qui surprend par sa richesse culturelle et la chaleur de ses habitants. A remplacer par ta propre description !",tags:["Europe","Culture","Gastronomie"]},
+  {name:"Angleterre",emoji:"🇬🇧",region:"Europe du Nord",img:"",desc:"Londres, ses musees gratuits, son energie multiculturelle et son architecture melant tradition et modernite. Visite trois fois — une destination qui ne lasse pas. A remplacer par ta propre description !",tags:["Europe","x3","Culture"]},
+  {name:"Fuerteventura",emoji:"🏄",region:"Espagne / Atlantique",img:"fuerteventura.jpg",desc:"Des plages interminables battues par le vent, des dunes de sable blanc et un ocean parfait pour le surf. Fuerteventura c'est la sauvagerie des Canaries. A remplacer par ta propre description !",tags:["Surf","Vent","Canaries"]},
+  {name:"Espagne",emoji:"🇪🇸",region:"Europe du Sud",img:"",desc:"Entre l'architecture delirante de Gaudi, les plages de la Costa Brava et la vie nocturne madrilene — l'Espagne est une destination qui se redécouvre a chaque visite. A remplacer par ta propre description !",tags:["Europe","x2","Culture"]},
+  {name:"Sicile",emoji:"🍝",region:"Italie / Mediterranee",img:"",desc:"La plus grande ile de la Mediterranee, carrefour de civilisations depuis des millenaires. Gastronomie exceptionnelle, temples grecs, volcans — la Sicile est une destination qui depasse toutes les attentes. A remplacer par ta propre description !",tags:["Italie","Gastronomie","Histoire"]},
+  {name:"Tunisie",emoji:"🐪",region:"Afrique du Nord",img:"",desc:"Du Sahara aux plages de Djerba, en passant par les medinas de Tunis et Kairouan — la Tunisie concentre une incroyable diversite de paysages et d'histoire. A remplacer par ta propre description !",tags:["Maghreb","Sahara","Culture"]},
+  {name:"Allemagne",emoji:"🇩🇪",region:"Europe Centrale",img:"",desc:"La rigueur et l'innovation allemande se retrouvent dans chaque aspect du pays — architecture, design, ingenierie. Une destination qui parle directement a l'ingenieur que je veux devenir. A remplacer par ta propre description !",tags:["Europe","Ingenierie","Culture"]},
+  {name:"Mexique",emoji:"🇲🇽",region:"Amerique Centrale",img:"",desc:"Pyramides mayas, cenotes turquoise, street food explosif et nuits de Mexico — le Mexique est un pays d'une richesse et d'une diversite qui depassent largement les cliches. A remplacer par ta propre description !",tags:["Amerique","Culture","Gastronomie"]},
+  {name:"Corse",emoji:"⛰️",region:"France / Mediterranee",img:"",desc:"L'ile de Beaute — montagnes qui plongent dans la mer, maquis parfume, eau cristalline. La Corse est une destination unique en Europe, sauvage et majestueuse. A remplacer par ta propre description !",tags:["France","Montagne","Mer"]},
+  {name:"Cuba",emoji:"🚗",region:"Caraibes",img:"",desc:"Une ile suspendue dans le temps — voitures des annees 50, musique qui s'echappe de chaque fenetre, architecture coloniale et une chaleur humaine incomparable. Cuba est une experience unique. A remplacer par ta propre description !",tags:["Caraibes","Histoire","Musique"]},
+  {name:"Punta Cana",emoji:"🌅",region:"Republique Dominicaine",img:"",desc:"Cocotiers, plages de sable fin, eaux turquoise — Punta Cana c'est la quintessence des Caraibes. Un sejour sous le signe de la detente totale et des couchers de soleil spectaculaires. A remplacer par ta propre description !",tags:["Caraibes","Plage","Soleil"]},
+  {name:"Italie",emoji:"🇮🇹",region:"Europe du Sud",img:"Rome.JPG",desc:"Rome, Florence, Venise — l'Italie est un musee a ciel ouvert dote d'une gastronomie incomparable. Un pays ou chaque rue, chaque plat, chaque monument raconte des millenaires d'histoire. A remplacer par ta propre description !",tags:["Europe","Culture","Gastronomie"]},
+  {name:"Egypte",emoji:"🐫",region:"Afrique du Nord",img:"",video:"egypte.mov",desc:"Se retrouver face aux pyramides de Gizeh, naviguer sur le Nil, plonger dans la mer Rouge — l'Egypte est une destination hors du temps qui reunit histoire antique et nature spectaculaire. A remplacer par ta propre description !",tags:["Afrique","Histoire","Plongee"]}
+];
+
+var sports = [
+  {name:"Football",emoji:"⚽",type:"Sport collectif",img:"",desc:"Le football c'est le sport de mon enfance, celui qui m'a appris l'esprit d'equipe, la communication et la gestion de la pression. Jouer collectif, lire le jeu, anticiper — des reflexes utiles dans tous les aspects de la vie. A remplacer par ta propre description !",tags:["Collectif","Tactique","Endurance"]},
+  {name:"Natation",emoji:"🏊",type:"Sport d'endurance",img:"",desc:"La natation c'est le sport du calme et de l'endurance. Dans l'eau, plus de bruit, juste le rythme de la respiration et des bras. Une discipline qui développe autant la resilience mentale que la condition physique. A remplacer par ta propre description !",tags:["Endurance","Mental","Calme"]},
+  {name:"Escalade",emoji:"🧗",type:"Sport de precision",img:"",desc:"L'escalade c'est un probleme a resoudre. Lecture du rocher, gestion du poids, placement des pieds — chaque voie est un puzzle physique et mental. Une discipline qui combine force, souplesse et sang-froid. A remplacer par ta propre description !",tags:["Precision","Mental","Force"]},
+  {name:"Ski",emoji:"⛷️",type:"Sport de glisse",img:"",desc:"Descendre une piste a pleine vitesse, sentir la neige sous les carres, lire le relief pour anticiper chaque virage. Le ski est pour moi synonyme de liberte et d'adrénaline maitrisee. La montagne en hiver est un terrain de jeu unique. A remplacer par ta propre description !",tags:["Vitesse","Montagne","Adrénaline"]},
+  {name:"Snowboard",emoji:"🏂",type:"Sport de glisse",img:"",desc:"Le snowboard apporte une sensation tres differente du ski — la position de profil, le rapport au sol, les courbes plus amples. C'est une autre langue corporelle sur la neige, qui demande plus d'ecoute du corps. A remplacer par ta propre description !",tags:["Style","Montagne","Glisse"]},
+  {name:"Gym urbaine",emoji:"🤸",type:"Sport urbain",img:"",desc:"Transformer la ville en salle de sport. Tractions, figures de force et d'equilibre — la gym urbaine demande une maitrise complete du corps et une progression patiente. Elle m'a appris que la vraie force vient de l'interieur. A remplacer par ta propre description !",tags:["Force","Urbain","Corps"]},
+  {name:"Golf",emoji:"⛳",type:"Initiation",img:"",desc:"Le golf m'a appris que certains sports se jouent d'abord dans la tete. La precision requise, la patience, la gestion des emotions — une initiation qui m'a ouvert les yeux sur un sport bien plus technique et exigeant que son image ne le laisse penser. A remplacer !",tags:["Precision","Mental","Initiation"]},
+  {name:"Surf",emoji:"🌊",type:"Initiation",img:"",desc:"Lire l'ocean, sentir le bon moment pour ramer, trouver l'equilibre sur la planche — le surf est une negociation permanente avec la nature. Une initiation fascinante qui m'a donne un profond respect pour la mer. A remplacer par ta propre description !",tags:["Ocean","Equilibre","Initiation"]},
+  {name:"Ski nautique",emoji:"🚤",type:"Initiation",img:"",desc:"Tenu par la corde, traine par le bateau — le ski nautique combine equilibre, force et vitesse sur l'eau. Une initiation sportive et ludique qui melange l'adrénaline de la vitesse et la fraicheur de l'eau. A remplacer par ta propre description !",tags:["Eau","Vitesse","Initiation"]}
+];
+
+// ══ EXPLORER ENGINE ══
+var travelIdx = 0, sportIdx = 0;
+
+function buildNav(data, id, fn) {
+  var nav = document.getElementById(id);
+  nav.innerHTML = '';
+  data.forEach(function(item, i) {
+    var btn = document.createElement('button');
+    btn.className = 'explorer-nav-btn' + (i===0?' active':'');
+    btn.textContent = item.emoji + ' ' + item.name;
+    btn.onclick = function(){ fn(i); };
+    nav.appendChild(btn);
   });
 }
 
-observe('.card', 80);
-observe('.mini-card', 80);
-observe('.teaser-item', 80);
-observe('.tl', 120);
-observe('.sk', 80);
-observe('.chip', 50);
-observe('.goal', 0);
-observe('.quote', 0);
-observe('.pcrd', 90);
-observe('.dest', 30);
-observe('.sp', 60);
+function updateExplorer(data, idx, ids) {
+  var d = data[idx];
+  var img = document.getElementById(ids.img);
+  var vid = ids.video ? document.getElementById(ids.video) : null;
+
+  if (d.video && vid) {
+    img.style.display = 'none';
+    vid.style.display = 'block';
+    if (vid.getAttribute('src') !== d.video) {
+      vid.setAttribute('src', d.video);
+      vid.load();
+      vid.play();
+    }
+  } else {
+    if (vid) { vid.pause(); vid.style.display = 'none'; }
+    img.style.display = 'block';
+    img.classList.add('fade');
+    setTimeout(function(){
+      img.src = d.img; img.alt = d.name;
+      img.onload = function(){ img.classList.remove('fade'); };
+      img.onerror = function(){ img.classList.remove('fade'); };
+    }, 200);
+  }
+
+  document.getElementById(ids.counter).textContent = String(idx+1).padStart(2,'0') + ' / ' + String(data.length).padStart(2,'0');
+
+  var nameEl = document.getElementById(ids.name);
+  nameEl.textContent = d.name;
+  if (typeof window.applyI18nToElement === 'function') window.applyI18nToElement(nameEl);
+
+  var emojiEl = document.getElementById(ids.emoji);
+  emojiEl.textContent = d.emoji + ' ' + (d.region || d.type);
+  if (typeof window.applyI18nToElement === 'function') window.applyI18nToElement(emojiEl);
+
+  var descEl = document.getElementById(ids.desc);
+  descEl.textContent = d.desc;
+  if (typeof window.applyI18nToElement === 'function') window.applyI18nToElement(descEl);
+
+  var tagsEl = document.getElementById(ids.tags);
+  tagsEl.innerHTML = d.tags.map(function(t){ return '<span class="explorer-tag" data-i18n>'+t+'</span>'; }).join('');
+  if (typeof window.applyI18nToElement === 'function') window.applyI18nToElement(tagsEl);
+
+  document.querySelectorAll('#'+ids.nav+' .explorer-nav-btn').forEach(function(btn,i){
+    btn.classList.toggle('active', i===idx);
+    if(i===idx) btn.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  });
+}
+
+var tIds = {img:'travel-img',video:'travel-video',counter:'travel-counter',name:'travel-name',emoji:'travel-emoji',desc:'travel-desc',tags:'travel-tags',nav:'travel-nav'};
+var sIds = {img:'sport-img',counter:'sport-counter',name:'sport-name',emoji:'sport-emoji',desc:'sport-desc',tags:'sport-tags',nav:'sport-nav'};
+
+function travelNav(dir){ travelIdx=(travelIdx+dir+travels.length)%travels.length; updateExplorer(travels,travelIdx,tIds); }
+function travelGo(i){ travelIdx=i; updateExplorer(travels,travelIdx,tIds); }
+function sportNav(dir){ sportIdx=(sportIdx+dir+sports.length)%sports.length; updateExplorer(sports,sportIdx,sIds); }
+function sportGo(i){ sportIdx=i; updateExplorer(sports,sportIdx,sIds); }
+
+buildNav(travels,'travel-nav',travelGo);
+buildNav(sports,'sport-nav',sportGo);
 </script>
 
-<!-- D3 World Map -->
+<!-- D3 Map -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
-var destinations = [
-  { name: "Bahamas",       lon: -77.4,  lat: 25.0  },
-  { name: "Bali",          lon: 115.1,  lat: -8.4  },
-  { name: "Maroc",         lon: -7.0,   lat: 31.8  },
-  { name: "Cap-Vert",      lon: -24.0,  lat: 15.1  },
-  { name: "Martinique",    lon: -61.0,  lat: 14.6  },
-  { name: "Guadeloupe",    lon: -61.6,  lat: 16.3, count: "x2" },
-  { name: "Portugal",      lon: -8.2,   lat: 39.4  },
-  { name: "Angleterre",    lon: -1.5,   lat: 52.4, count: "x3" },
-  { name: "Fuerteventura", lon: -14.0,  lat: 28.4  },
-  { name: "Espagne",       lon: -3.7,   lat: 40.4, count: "x2" },
-  { name: "Sicile",        lon: 14.0,   lat: 37.6  },
-  { name: "Tunisie",       lon: 9.5,    lat: 33.8  },
-  { name: "Allemagne",     lon: 10.4,   lat: 51.2  },
-  { name: "Mexique",       lon: -102.5, lat: 23.6  },
-  { name: "Corse",         lon: 9.1,    lat: 42.1  },
-  { name: "Cuba",          lon: -79.5,  lat: 21.5  },
-  { name: "Punta Cana",    lon: -68.4,  lat: 18.6  },
-  { name: "Italie",        lon: 12.5,   lat: 42.5  },
-  { name: "Egypte",        lon: 30.8,   lat: 26.8  }
+var destinations=[
+  {name:"Bahamas",lon:-77.4,lat:25.0},{name:"Bali",lon:115.1,lat:-8.4},
+  {name:"Maroc",lon:-7.0,lat:31.8},{name:"Cap-Vert",lon:-24.0,lat:15.1},
+  {name:"Martinique",lon:-61.0,lat:14.6},{name:"Guadeloupe",lon:-61.6,lat:16.3,count:"x2"},
+  {name:"Portugal",lon:-8.2,lat:39.4},{name:"Angleterre",lon:-1.5,lat:52.4,count:"x3"},
+  {name:"Fuerteventura",lon:-14.0,lat:28.4},{name:"Espagne",lon:-3.7,lat:40.4,count:"x2"},
+  {name:"Sicile",lon:14.0,lat:37.6},{name:"Tunisie",lon:9.5,lat:33.8},
+  {name:"Allemagne",lon:10.4,lat:51.2},{name:"Mexique",lon:-102.5,lat:23.6},
+  {name:"Corse",lon:9.1,lat:42.1},{name:"Cuba",lon:-79.5,lat:21.5},
+  {name:"Punta Cana",lon:-68.4,lat:18.6},{name:"Italie",lon:12.5,lat:42.5},
+  {name:"Egypte",lon:30.8,lat:26.8}
 ];
-
-var W = 960, H = 500;
-var svg = d3.select("#worldmap").attr("viewBox", "0 0 " + W + " " + H);
-var projection = d3.geoNaturalEarth1().scale(153).translate([W/2, H/2]);
-var path = d3.geoPath().projection(projection);
-var tooltip = document.getElementById("map-tooltip");
+var W=960,H=500;
+var svg=d3.select("#worldmap").attr("viewBox","0 0 "+W+" "+H);
+var proj=d3.geoNaturalEarth1().scale(153).translate([W/2,H/2]);
+var pathGen=d3.geoPath().projection(proj);
+var tip=document.getElementById("map-tooltip");
 
 fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
   .then(function(r){ return r.json(); })
@@ -720,7 +454,7 @@ fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
 
     var graticule = d3.geoGraticule()();
     svg.append("path").datum(graticule)
-      .attr("d", path)
+      .attr("d", pathGen)
       .attr("fill","none")
       .attr("stroke","rgba(255,255,255,0.04)")
       .attr("stroke-width","0.5");
@@ -729,10 +463,10 @@ fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
       .data(countries.features)
       .enter().append("path")
       .attr("class","map-country")
-      .attr("d", path);
+      .attr("d", pathGen);
 
     destinations.forEach(function(d, i){
-      var coords = projection([d.lon, d.lat]);
+      var coords = proj([d.lon, d.lat]);
       if(!coords) return;
       var x = coords[0], y = coords[1];
 
@@ -757,26 +491,20 @@ fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json")
         .attr("class","map-dot")
         .attr("fill","#ff3b30")
         .style("filter","drop-shadow(0 0 5px rgba(255,59,48,0.9))")
-        .on("mouseover", function(event){
+        .on("mouseover", function(){
           var label = d.name + (d.count ? " (" + d.count + ")" : "");
-          if (tooltip) {
-            tooltip.textContent = label;
-            tooltip.style.opacity = "1";
+          if (tip) {
+            tip.textContent = label;
+            tip.style.opacity = "1";
           }
         })
         .on("mouseout", function(){
-          if (tooltip) tooltip.style.opacity = "0";
+          if (tip) tip.style.opacity = "0";
         });
     });
   });
 </script>
-<script>
-function toggleDetail(id) {
-  var wrap = document.getElementById('wrap-' + id);
-  var btn = document.getElementById('btn-' + id);
-  wrap.classList.toggle('open');
-  btn.classList.toggle('open');
-}
-</script>
+
+<script defer src="i18n.js"></script>
 </body>
 </html>
